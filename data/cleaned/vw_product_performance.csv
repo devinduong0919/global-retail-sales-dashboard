@@ -1,0 +1,40 @@
+category,subcategory,brand,product_name,revenue_usd,profit_usd,profit_margin,orders,quantity_sold,average_selling_price
+Audio,Headphones,Adventure Works,Litware Headphone 3,43301.81,18452.09,0.4261,27,54,801.89
+Audio,Headphones,Litware,Fabrikam Headphone 2,34471.32,10740.62,0.3116,28,49,703.5
+Audio,Headphones,Proseware,Northwind Headphone 1,91377.0,38769.72,0.4243,32,66,1384.5
+Audio,Speakers,Adventure Works,Northwind Speaker 3,33857.55,12058.59,0.3562,30,61,555.04
+Audio,Speakers,Contoso,Contoso Speaker 1,51156.61,18547.61,0.3626,24,50,1023.13
+Audio,Speakers,Litware,Northwind Speaker 2,20531.65,9003.15,0.4385,30,50,410.63
+Cameras,Digital Cameras,Contoso,Adventure Works Digital Camera 2,87337.58,31962.78,0.366,34,65,1343.66
+Cameras,Digital Cameras,Northwind,Adventure Works Digital Camera 3,47405.32,16984.42,0.3583,29,57,831.67
+Cameras,Digital Cameras,Northwind,Proseware Digital Camera 1,23483.28,10791.42,0.4595,25,46,510.51
+Cameras,Lenses,Contoso,Adventure Works Lense 1,53474.96,16050.77,0.3002,23,43,1243.6
+Cameras,Lenses,Contoso,Northwind Lense 3,14812.7,6117.71,0.413,30,51,290.45
+Cameras,Lenses,Litware,Litware Lense 2,26921.49,4998.72,0.1857,28,57,472.31
+Cell Phones,Accessories,Northwind,Adventure Works Accessorie 2,67713.98,19772.06,0.292,39,78,868.13
+Cell Phones,Accessories,Northwind,Northwind Accessorie 3,45868.32,15095.89,0.3291,39,67,684.6
+Cell Phones,Accessories,Proseware,Adventure Works Accessorie 1,17814.47,6339.39,0.3559,24,41,434.5
+Cell Phones,Smartphones,Adventure Works,Adventure Works Smartphone 2,62637.08,22944.38,0.3663,24,54,1159.95
+Cell Phones,Smartphones,Fabrikam,Northwind Smartphone 3,70620.31,23362.12,0.3308,33,63,1120.96
+Cell Phones,Smartphones,Northwind,Litware Smartphone 1,48205.27,18774.35,0.3895,37,71,678.95
+Computers,Desktops,Contoso,Proseware Desktop 3,98343.48,41921.73,0.4263,39,77,1277.19
+Computers,Desktops,Litware,Northwind Desktop 2,28191.76,11021.11,0.3909,32,69,408.58
+Computers,Desktops,Litware,Proseware Desktop 1,67501.02,14822.1,0.2196,27,62,1088.73
+Computers,Laptops,Adventure Works,Litware Laptop 3,5108.19,1507.55,0.2951,27,58,88.07
+Computers,Laptops,Contoso,Northwind Laptop 2,84518.61,22844.31,0.2703,44,87,971.48
+Computers,Laptops,Litware,Litware Laptop 1,17891.99,6649.69,0.3717,33,61,293.31
+Computers,Monitors,Contoso,Adventure Works Monitor 2,36079.54,16071.94,0.4455,28,60,601.33
+Computers,Monitors,Litware,Adventure Works Monitor 3,81980.58,29137.5,0.3554,30,61,1343.94
+Computers,Monitors,Proseware,Contoso Monitor 1,44211.22,16812.42,0.3803,25,55,803.84
+Home Appliances,Kitchen Appliances,Adventure Works,Adventure Works Kitchen Appliance 2,24358.23,9142.38,0.3753,39,65,374.74
+Home Appliances,Kitchen Appliances,Proseware,Northwind Kitchen Appliance 3,63918.42,32728.82,0.512,19,40,1597.96
+Home Appliances,Kitchen Appliances,Proseware,Proseware Kitchen Appliance 1,19523.53,8173.93,0.4187,43,80,244.04
+Home Appliances,Vacuums,Adventure Works,Adventure Works Vacuum 3,17487.28,4619.53,0.2642,17,25,699.49
+Home Appliances,Vacuums,Fabrikam,Contoso Vacuum 1,12694.54,5901.34,0.4649,44,74,171.55
+Home Appliances,Vacuums,Fabrikam,Fabrikam Vacuum 2,26921.24,10974.68,0.4077,33,72,373.91
+TV and Video,Streaming Devices,Northwind,Fabrikam Streaming Device 2,54744.92,25976.44,0.4745,25,52,1052.79
+TV and Video,Streaming Devices,Proseware,Litware Streaming Device 1,20581.57,7694.44,0.3739,27,57,361.08
+TV and Video,Streaming Devices,Proseware,Litware Streaming Device 3,35063.83,10888.99,0.3105,30,69,508.17
+TV and Video,Televisions,Fabrikam,Litware Television 3,59877.55,28649.07,0.4785,26,46,1301.69
+TV and Video,Televisions,Northwind,Adventure Works Television 1,44699.11,14412.64,0.3224,32,59,757.61
+TV and Video,Televisions,Northwind,Fabrikam Television 2,23814.95,4343.0,0.1824,37,76,313.35

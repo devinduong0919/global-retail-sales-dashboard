@@ -1,0 +1,9 @@
+store_key,store_country,store_state,channel,square_meters,open_date,revenue_usd,profit_usd,profit_margin,orders,quantity_sold,average_delivery_days
+0,Online,Online,Online,0.0,2015-01-01,470825.64,165764.34,0.3521,323,658,4.98
+1,United States,Washington,In-Store,1500.0,2015-05-02,196662.99,77613.15,0.3947,125,263,5.21
+2,United States,California,In-Store,800.0,2014-12-10,174111.48,64002.22,0.3676,129,251,5.12
+3,United States,New York,In-Store,1200.0,2012-11-08,176771.42,67796.61,0.3835,120,237,4.86
+4,Canada,Ontario,In-Store,1000.0,2018-11-19,150288.56,29094.54,0.1936,123,252,5.1
+5,Germany,Berlin,In-Store,800.0,2015-02-18,200958.76,86433.62,0.4301,117,228,5.47
+6,United Kingdom,England,In-Store,800.0,2017-03-09,241827.55,126533.71,0.5232,124,242,5.09
+7,Australia,New South Wales,In-Store,800.0,2012-01-06,97055.86,7821.21,0.0806,104,197,5.04

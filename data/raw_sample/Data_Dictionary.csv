@@ -1,0 +1,38 @@
+Table,Field,Description
+Customers.csv,CustomerKey,CustomerKey field from the Customers table.
+Customers.csv,Gender,Gender field from the Customers table.
+Customers.csv,Name,Name field from the Customers table.
+Customers.csv,City,City field from the Customers table.
+Customers.csv,State Code,State Code field from the Customers table.
+Customers.csv,State,State field from the Customers table.
+Customers.csv,Zip Code,Zip Code field from the Customers table.
+Customers.csv,Country,Country field from the Customers table.
+Customers.csv,Continent,Continent field from the Customers table.
+Customers.csv,Birthday,Birthday field from the Customers table.
+Products.csv,ProductKey,ProductKey field from the Products table.
+Products.csv,Product Name,Product Name field from the Products table.
+Products.csv,Brand,Brand field from the Products table.
+Products.csv,Color,Color field from the Products table.
+Products.csv,Unit Cost USD,Unit Cost USD field from the Products table.
+Products.csv,Unit Price USD,Unit Price USD field from the Products table.
+Products.csv,SubcategoryKey,SubcategoryKey field from the Products table.
+Products.csv,Subcategory,Subcategory field from the Products table.
+Products.csv,CategoryKey,CategoryKey field from the Products table.
+Products.csv,Category,Category field from the Products table.
+Stores.csv,StoreKey,StoreKey field from the Stores table.
+Stores.csv,Country,Country field from the Stores table.
+Stores.csv,State,State field from the Stores table.
+Stores.csv,Square Meters,Square Meters field from the Stores table.
+Stores.csv,Open Date,Open Date field from the Stores table.
+Sales.csv,Order Number,Order Number field from the Sales table.
+Sales.csv,Line Item,Line Item field from the Sales table.
+Sales.csv,Order Date,Order Date field from the Sales table.
+Sales.csv,Delivery Date,Delivery Date field from the Sales table.
+Sales.csv,CustomerKey,CustomerKey field from the Sales table.
+Sales.csv,StoreKey,StoreKey field from the Sales table.
+Sales.csv,ProductKey,ProductKey field from the Sales table.
+Sales.csv,Quantity,Quantity field from the Sales table.
+Sales.csv,Currency Code,Currency Code field from the Sales table.
+Exchange_Rates.csv,Date,Date field from the Exchange_Rates table.
+Exchange_Rates.csv,Currency,Currency field from the Exchange_Rates table.
+Exchange_Rates.csv,Exchange,Exchange field from the Exchange_Rates table.

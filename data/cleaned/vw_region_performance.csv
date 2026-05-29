@@ -1,0 +1,8 @@
+continent,country,state,revenue_usd,profit_usd,profit_margin,orders,unique_customers,revenue_per_customer
+Australia,Australia,New South Wales,261316.84,82669.45,0.3164,182,15,17421.12
+Europe,Germany,Berlin,225256.24,85951.78,0.3816,145,12,18771.35
+Europe,United Kingdom,England,210278.19,89879.77,0.4274,158,14,15019.87
+North America,Canada,Ontario,309915.9,99768.75,0.3219,219,21,14757.9
+North America,United States,California,288491.57,107965.51,0.3742,188,17,16970.09
+North America,United States,New York,149752.55,57741.2,0.3856,106,8,18719.07
+North America,United States,Washington,263490.97,101082.94,0.3836,164,13,20268.54

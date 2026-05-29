@@ -1,0 +1,17 @@
+# Local database outputs
+*.db
+*.sqlite
+*.sqlite3
+
+# Power BI local cache
+*.pbix~
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+*.pyc
+
+# Optional: uncomment if full raw files are too large for GitHub
+# data/raw/*.csv

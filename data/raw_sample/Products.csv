@@ -1,0 +1,40 @@
+ProductKey,Product Name,Brand,Color,Unit Cost USD,Unit Price USD,SubcategoryKey,Subcategory,CategoryKey,Category
+2001,Litware Laptop 1,Litware,Black,184.3,308.72,1,Laptops,1,Computers
+2002,Northwind Laptop 2,Contoso,Red,708.9,967.39,1,Laptops,1,Computers
+2003,Litware Laptop 3,Adventure Works,Blue,62.08,91.16,1,Laptops,1,Computers
+2004,Proseware Desktop 1,Litware,Gray,849.66,1180.03,2,Desktops,1,Computers
+2005,Northwind Desktop 2,Litware,Red,248.85,432.51,2,Desktops,1,Computers
+2006,Proseware Desktop 3,Contoso,Silver,732.75,1324.34,2,Desktops,1,Computers
+2007,Contoso Monitor 1,Proseware,Gray,498.16,853.38,3,Monitors,1,Computers
+2008,Adventure Works Monitor 2,Contoso,Blue,333.46,615.13,3,Monitors,1,Computers
+2009,Adventure Works Monitor 3,Litware,White,866.28,1468.27,3,Monitors,1,Computers
+2010,Litware Smartphone 1,Northwind,Red,414.52,731.07,4,Smartphones,2,Cell Phones
+2011,Adventure Works Smartphone 2,Adventure Works,Blue,735.05,1195.72,4,Smartphones,2,Cell Phones
+2012,Northwind Smartphone 3,Fabrikam,Black,750.13,1248.77,4,Smartphones,2,Cell Phones
+2013,Adventure Works Accessorie 1,Proseware,Red,279.88,438.17,5,Accessories,2,Cell Phones
+2014,Adventure Works Accessorie 2,Northwind,White,614.64,913.03,5,Accessories,2,Cell Phones
+2015,Northwind Accessorie 3,Northwind,Silver,459.29,688.19,5,Accessories,2,Cell Phones
+2016,Northwind Headphone 1,Proseware,Black,797.08,1387.58,6,Headphones,3,Audio
+2017,Fabrikam Headphone 2,Litware,Blue,484.3,670.15,6,Headphones,3,Audio
+2018,Litware Headphone 3,Adventure Works,Gray,460.18,819.45,6,Headphones,3,Audio
+2019,Contoso Speaker 1,Contoso,Silver,652.18,1019.83,7,Speakers,3,Audio
+2020,Northwind Speaker 2,Litware,Red,230.57,399.87,7,Speakers,3,Audio
+2021,Northwind Speaker 3,Adventure Works,Gray,357.36,585.15,7,Speakers,3,Audio
+2022,Adventure Works Television 1,Northwind,Silver,513.33,768.08,8,Televisions,4,TV and Video
+2023,Fabrikam Television 2,Northwind,Black,256.21,341.9,8,Televisions,4,TV and Video
+2024,Litware Television 3,Fabrikam,White,678.88,1300.47,8,Televisions,4,TV and Video
+2025,Litware Streaming Device 1,Proseware,Red,226.09,359.24,9,Streaming Devices,4,TV and Video
+2026,Fabrikam Streaming Device 2,Northwind,White,553.24,1071.27,9,Streaming Devices,4,TV and Video
+2027,Litware Streaming Device 3,Proseware,White,350.36,512.08,9,Streaming Devices,4,TV and Video
+2028,Proseware Digital Camera 1,Northwind,Gray,275.91,533.06,10,Digital Cameras,5,Cameras
+2029,Adventure Works Digital Camera 2,Contoso,Black,851.92,1445.29,10,Digital Cameras,5,Cameras
+2030,Adventure Works Digital Camera 3,Northwind,White,533.7,842.49,10,Digital Cameras,5,Cameras
+2031,Adventure Works Lense 1,Contoso,Black,870.33,1241.73,11,Lenses,5,Cameras
+2032,Litware Lense 2,Litware,Black,384.61,500.71,11,Lenses,5,Cameras
+2033,Northwind Lense 3,Contoso,White,170.49,309.92,11,Lenses,5,Cameras
+2034,Proseware Kitchen Appliance 1,Proseware,Red,141.87,253.25,12,Kitchen Appliances,6,Home Appliances
+2035,Adventure Works Kitchen Appliance 2,Adventure Works,Silver,234.09,378.24,12,Kitchen Appliances,6,Home Appliances
+2036,Northwind Kitchen Appliance 3,Proseware,Red,779.74,1515.05,12,Kitchen Appliances,6,Home Appliances
+2037,Contoso Vacuum 1,Fabrikam,Gray,91.8,176.45,13,Vacuums,6,Home Appliances
+2038,Fabrikam Vacuum 2,Fabrikam,White,221.48,379.24,13,Vacuums,6,Home Appliances
+2039,Adventure Works Vacuum 3,Adventure Works,Gray,514.71,699.79,13,Vacuums,6,Home Appliances

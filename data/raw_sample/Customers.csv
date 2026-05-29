@@ -1,0 +1,101 @@
+CustomerKey,Gender,Name,City,State Code,State,Zip Code,Country,Continent,Birthday
+1001,Male,Alex Martin,London,ENG,England,28289,United Kingdom,Europe,1972-04-08
+1002,Male,Skyler Martin,London,ENG,England,65302,United Kingdom,Europe,1989-02-19
+1003,Male,Jordan Brown,Seattle,WA,Washington,13478,United States,North America,1969-09-20
+1004,Male,Drew Lee,Berlin,BE,Berlin,38893,Germany,Europe,1999-09-14
+1005,Female,Reese Lewis,Toronto,ON,Ontario,65392,Canada,North America,1955-03-23
+1006,Female,Taylor Brown,New York,NY,New York,22156,United States,North America,2003-06-04
+1007,Male,Riley Lewis,Toronto,ON,Ontario,15695,Canada,North America,1977-10-09
+1008,Female,Cameron Smith,London,ENG,England,48427,United Kingdom,Europe,1979-02-18
+1009,Female,Quinn Brown,Sydney,NSW,New South Wales,96673,Australia,Australia,2000-02-02
+1010,Female,Jordan Lewis,Los Angeles,CA,California,46434,United States,North America,1969-02-13
+1011,Female,Taylor Miller,Toronto,ON,Ontario,44993,Canada,North America,1977-04-22
+1012,Male,Quinn Lee,London,ENG,England,42087,United Kingdom,Europe,1965-09-24
+1013,Female,Avery Garcia,Los Angeles,CA,California,38785,United States,North America,1995-12-18
+1014,Female,Parker Clark,London,ENG,England,14207,United Kingdom,Europe,1958-04-27
+1015,Female,Avery Garcia,Sydney,NSW,New South Wales,51245,Australia,Australia,1959-04-19
+1016,Female,Avery Walker,Los Angeles,CA,California,44718,United States,North America,1996-08-05
+1017,Male,Drew Anderson,Los Angeles,CA,California,86622,United States,North America,1989-05-24
+1018,Female,Riley Brown,Toronto,ON,Ontario,21915,Canada,North America,1963-09-16
+1019,Male,Parker Smith,Sydney,NSW,New South Wales,99192,Australia,Australia,1964-11-06
+1020,Male,Avery Davis,Toronto,ON,Ontario,42953,Canada,North America,1993-08-17
+1021,Male,Skyler Martin,Berlin,BE,Berlin,44973,Germany,Europe,1962-11-18
+1022,Female,Jordan Garcia,Sydney,NSW,New South Wales,10425,Australia,Australia,1982-03-15
+1023,Female,Cameron Clark,London,ENG,England,91959,United Kingdom,Europe,1966-09-04
+1024,Male,Taylor Miller,New York,NY,New York,79514,United States,North America,2003-03-18
+1025,Female,Jamie Nguyen,Seattle,WA,Washington,50306,United States,North America,1962-06-27
+1026,Male,Morgan Walker,Los Angeles,CA,California,73699,United States,North America,1991-02-03
+1027,Male,Reese Anderson,Sydney,NSW,New South Wales,72296,Australia,Australia,1963-03-22
+1028,Male,Casey Anderson,Berlin,BE,Berlin,80686,Germany,Europe,1993-07-07
+1029,Male,Drew Garcia,Sydney,NSW,New South Wales,58944,Australia,Australia,1980-11-21
+1030,Female,Jordan Brown,Toronto,ON,Ontario,12757,Canada,North America,1969-02-11
+1031,Male,Quinn Brown,Berlin,BE,Berlin,92719,Germany,Europe,1955-02-23
+1032,Male,Jordan Walker,Seattle,WA,Washington,77391,United States,North America,1957-06-03
+1033,Female,Skyler Wilson,Los Angeles,CA,California,84847,United States,North America,1968-09-05
+1034,Female,Morgan Clark,Berlin,BE,Berlin,22363,Germany,Europe,1985-07-07
+1035,Female,Riley Davis,Seattle,WA,Washington,17100,United States,North America,1981-08-28
+1036,Male,Alex Davis,London,ENG,England,24322,United Kingdom,Europe,2001-06-26
+1037,Male,Morgan Anderson,Los Angeles,CA,California,34050,United States,North America,1983-03-14
+1038,Female,Morgan Lewis,New York,NY,New York,82132,United States,North America,1959-08-26
+1039,Male,Skyler Anderson,Seattle,WA,Washington,40982,United States,North America,1955-02-25
+1040,Female,Jamie Wilson,Los Angeles,CA,California,31579,United States,North America,1968-07-02
+1041,Male,Avery Garcia,Toronto,ON,Ontario,82845,Canada,North America,1984-05-14
+1042,Female,Taylor Brown,London,ENG,England,85914,United Kingdom,Europe,1973-04-02
+1043,Male,Drew Miller,London,ENG,England,72493,United Kingdom,Europe,1958-01-19
+1044,Male,Alex Anderson,Berlin,BE,Berlin,87992,Germany,Europe,1960-03-03
+1045,Male,Avery Smith,Seattle,WA,Washington,87924,United States,North America,1991-04-19
+1046,Male,Avery Lee,Seattle,WA,Washington,51467,United States,North America,1992-10-17
+1047,Male,Skyler Martin,New York,NY,New York,61876,United States,North America,1975-04-09
+1048,Female,Jamie Miller,Los Angeles,CA,California,70068,United States,North America,2003-02-01
+1049,Male,Jordan Anderson,Berlin,BE,Berlin,27361,Germany,Europe,1968-09-09
+1050,Male,Sage Brown,New York,NY,New York,67433,United States,North America,1978-05-06
+1051,Female,Quinn Clark,Sydney,NSW,New South Wales,97538,Australia,Australia,1996-09-01
+1052,Female,Sage Lee,Sydney,NSW,New South Wales,25129,Australia,Australia,1961-03-09
+1053,Male,Casey Garcia,Seattle,WA,Washington,54942,United States,North America,1993-04-23
+1054,Female,Cameron Wilson,Los Angeles,CA,California,93136,United States,North America,1971-01-03
+1055,Female,Alex Nguyen,Toronto,ON,Ontario,44335,Canada,North America,1976-03-21
+1056,Female,Cameron Martin,Los Angeles,CA,California,24663,United States,North America,1982-09-01
+1057,Male,Cameron Nguyen,Seattle,WA,Washington,29410,United States,North America,1978-10-18
+1058,Male,Alex Garcia,Toronto,ON,Ontario,37535,Canada,North America,1978-01-12
+1059,Male,Skyler Smith,London,ENG,England,63264,United Kingdom,Europe,1977-09-28
+1060,Male,Sage Walker,Berlin,BE,Berlin,33206,Germany,Europe,1970-03-26
+1061,Male,Taylor Martin,Toronto,ON,Ontario,97806,Canada,North America,1976-07-26
+1062,Male,Casey Johnson,Sydney,NSW,New South Wales,15075,Australia,Australia,1999-02-13
+1063,Female,Morgan Brown,Sydney,NSW,New South Wales,39831,Australia,Australia,1984-06-10
+1064,Male,Skyler Brown,Los Angeles,CA,California,19099,United States,North America,1980-06-09
+1065,Female,Riley Lee,Sydney,NSW,New South Wales,80282,Australia,Australia,1987-07-22
+1066,Male,Jordan Walker,New York,NY,New York,44795,United States,North America,1971-03-19
+1067,Male,Quinn Davis,Seattle,WA,Washington,51114,United States,North America,1977-12-26
+1068,Male,Avery Walker,Toronto,ON,Ontario,15817,Canada,North America,1991-04-09
+1069,Female,Alex Anderson,London,ENG,England,97900,United Kingdom,Europe,1989-11-24
+1070,Female,Avery Smith,Los Angeles,CA,California,51145,United States,North America,1997-06-20
+1071,Male,Drew Walker,London,ENG,England,97410,United Kingdom,Europe,1974-09-10
+1072,Female,Avery Martin,Toronto,ON,Ontario,35144,Canada,North America,1973-09-05
+1073,Female,Skyler Martin,Toronto,ON,Ontario,49446,Canada,North America,1966-10-19
+1074,Male,Casey Garcia,Toronto,ON,Ontario,86019,Canada,North America,1968-07-26
+1075,Female,Jamie Wilson,Berlin,BE,Berlin,77000,Germany,Europe,1983-11-07
+1076,Male,Skyler Smith,Toronto,ON,Ontario,92960,Canada,North America,1973-09-22
+1077,Female,Jordan Lewis,Berlin,BE,Berlin,50687,Germany,Europe,2003-04-22
+1078,Male,Taylor Nguyen,Los Angeles,CA,California,90120,United States,North America,1957-04-16
+1079,Male,Jamie Davis,Sydney,NSW,New South Wales,60328,Australia,Australia,1995-10-07
+1080,Female,Morgan Johnson,Toronto,ON,Ontario,23970,Canada,North America,1996-12-01
+1081,Female,Morgan Johnson,Sydney,NSW,New South Wales,16582,Australia,Australia,1999-09-15
+1082,Male,Sage Lewis,Berlin,BE,Berlin,70901,Germany,Europe,1962-08-05
+1083,Female,Reese Walker,London,ENG,England,76162,United Kingdom,Europe,1983-10-27
+1084,Female,Sage Johnson,Toronto,ON,Ontario,43972,Canada,North America,2002-08-15
+1085,Male,Parker Lee,Sydney,NSW,New South Wales,92149,Australia,Australia,1972-09-16
+1086,Female,Jamie Smith,Los Angeles,CA,California,45614,United States,North America,2000-05-08
+1087,Female,Sage Anderson,New York,NY,New York,40311,United States,North America,1960-03-05
+1088,Male,Drew Brown,Toronto,ON,Ontario,53369,Canada,North America,1959-07-14
+1089,Female,Avery Nguyen,Berlin,BE,Berlin,86556,Germany,Europe,1968-07-13
+1090,Male,Parker Walker,London,ENG,England,72518,United Kingdom,Europe,2003-10-13
+1091,Female,Casey Clark,Seattle,WA,Washington,81582,United States,North America,1979-07-18
+1092,Male,Jamie Brown,Sydney,NSW,New South Wales,13804,Australia,Australia,1972-07-16
+1093,Female,Skyler Lee,Toronto,ON,Ontario,71261,Canada,North America,1980-12-06
+1094,Male,Sage Davis,Los Angeles,CA,California,13552,United States,North America,1992-10-22
+1095,Female,Taylor Lewis,Seattle,WA,Washington,44099,United States,North America,1984-03-02
+1096,Female,Morgan Wilson,Toronto,ON,Ontario,59692,Canada,North America,1975-06-25
+1097,Female,Casey Lewis,New York,NY,New York,80702,United States,North America,1960-08-01
+1098,Female,Morgan Lee,Seattle,WA,Washington,14067,United States,North America,1959-11-02
+1099,Male,Parker Nguyen,Los Angeles,CA,California,26544,United States,North America,1994-03-08
+1100,Male,Quinn Brown,Toronto,ON,Ontario,58351,Canada,North America,1984-12-09
