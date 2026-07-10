@@ -69,7 +69,6 @@ global-retail-sales-dashboard/
 ├── docs/
 │   ├── business_summary.md
 │   ├── business_summary.pdf
-│   ├── resume_bullets.md
 │   └── project_checklist.md
 └── images/
     └── dashboard_preview.png
